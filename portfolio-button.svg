@@ -1,0 +1,12 @@
+<svg width="560" height="104" viewBox="0 0 560 104" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">打开窦月超的个人作品集</title>
+  <desc id="desc">A dark pill-shaped button with an orange star and a cream arrow.</desc>
+  <rect x="4" y="14" width="552" height="84" rx="42" fill="#1C2731" opacity="0.14"/>
+  <rect x="4" y="10" width="552" height="84" rx="42" fill="#1C2731"/>
+  <rect x="28" y="30" width="44" height="44" rx="13" fill="#E9652B"/>
+  <path d="M50 37L53.6 45.4L62 49L53.6 52.6L50 61L46.4 52.6L38 49L46.4 45.4L50 37Z" fill="#FFF7ED"/>
+  <text x="92" y="53" fill="#F8F4EC" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans SC', Arial, sans-serif" font-size="27" font-weight="700" letter-spacing="1">打开我的作品集</text>
+  <text x="93" y="80" fill="#E9C98A" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-style="italic">Yuechao's workbench</text>
+  <circle cx="504" cy="52" r="25" fill="#E9652B"/>
+  <path d="M494 52H514M505 42L515 52L505 62" stroke="#FFF7ED" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
