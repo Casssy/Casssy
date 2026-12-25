@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./hero.svg" alt="Yuechao Dou · AI Product Manager — PRODUCT, engineered." width="100%" />
+<img src="./hero-sakura.svg" alt="Yuechao Dou · AI Product Manager — PRODUCT, engineered." width="100%" />
 
 # 窦月超 · Yuechao Dou
 
@@ -19,7 +19,7 @@
 
 <p align="center">
   <a href="https://personal-portfolio-phi-vert.vercel.app/">
-    <img src="./portfolio-button.svg" alt="打开窦月超的个人作品集" width="280" />
+    <img src="./portfolio-button-sakura.svg" alt="打开窦月超的个人作品集" width="280" />
   </a>
 </p>
 

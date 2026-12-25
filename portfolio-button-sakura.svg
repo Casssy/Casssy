@@ -1,0 +1,19 @@
+<svg width="560" height="104" viewBox="0 0 560 104" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">打开窦月超的个人作品集</title>
+  <desc id="desc">A berry-pink pill-shaped button with a cream star tile and a cream arrow.</desc>
+  <defs>
+    <linearGradient id="btn-sakura" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#B34873"/>
+      <stop offset="1" stop-color="#DA7099"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="14" width="552" height="84" rx="42" fill="#B34873" opacity="0.16"/>
+  <rect x="4" y="10" width="552" height="84" rx="42" fill="url(#btn-sakura)"/>
+  <path d="M52 14C140 11.5 300 11.5 506 14" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" opacity="0.24"/>
+  <rect x="28" y="30" width="44" height="44" rx="13" fill="#FFE4EF"/>
+  <path d="M50 37L53.6 45.4L62 49L53.6 52.6L50 61L46.4 52.6L38 49L46.4 45.4L50 37Z" fill="#C85582"/>
+  <text x="92" y="53" fill="#FFF9FC" font-family="'Microsoft YaHei', 'PingFang SC', 'Noto Sans SC', Arial, sans-serif" font-size="27" font-weight="700" letter-spacing="1">打开我的作品集</text>
+  <text x="93" y="80" fill="#FFDBE9" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-style="italic">Yuechao's workbench</text>
+  <circle cx="504" cy="52" r="25" fill="#FFF4F9"/>
+  <path d="M494 52H514M505 42L515 52L505 62" stroke="#B34873" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
